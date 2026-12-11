@@ -27,3 +27,8 @@ Thumbs.db
 # Security reports
 security/reports/*
 !security/reports/.gitkeep
+
+.venv/
+__pycache__/
+*.pyc
+.env
